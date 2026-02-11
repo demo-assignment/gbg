@@ -1,5 +1,5 @@
 Task 1 – Component & State (20 minutes):
-- Create a functional React component inside a Next.js app.
-- Display a list of 5 hardcoded event names
-- Add a search input that filters the list in real time (case-insensitive).
-- Use React hooks (useState and useEffect).
+- Create a functional React component inside a Next.js app. x
+- Display a list of 5 hardcoded event names x
+- Add a search input that filters the list in real time (case-insensitive). x
+- Use React hooks (useState and useEffect). useState x, useEffect x

@@ -1,0 +1,26 @@
+Task 1 – Component & State (20 minutes):
+- Create a functional React component inside a Next.js app. x
+- Display a list of 5 hardcoded event names x
+- Add a search input that filters the list in real time (case-insensitive). x
+- Use React hooks (useState and useEffect). useState x, useEffect x
+
+
+Task 2 – Dynamic Routing with App Router (20 minutes)
+Goal: Use the App Router to build a basic dynamic route using modern Next.js
+practices.
+Instructions:
+1. Use the /app directory structure (not /pages) x
+2. Create a route: /app/events/page.tsx → Displays a list of 5 hardcoded events (each
+with a name and ID) /app/events/[id]/page.tsx → Shows the event detail (name and ID) x
+3. Use: generateStaticParams() to generate paths for static generation Async server
+components to fetch the event data (from hardcoded or mock data) x
+4. Bonus:
+Add Tailwind styling x
+Add a link back from the detail page to the list x
+
+
+Task 3 – API Route (20 minutes):
+- Create an API route at /api/hello. x
+- Accepts a POST request with JSON: { name: "David" } x
+- Returns: { message: "Hello, David!" } x
+- Bonus: If time allows, use fetch() from a simple form to test this route.
